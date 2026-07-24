@@ -183,7 +183,7 @@ th {
 
 
     .details {
-        background: 200px;
+        background: 100px;
     }
 
     .site-footer {
@@ -198,7 +198,7 @@ th {
 
     .footer-col {
         flex: 1;
-        min-width: 200px;
+        min-width: 70px;
     }
 
     .footer-col h3 {
@@ -224,7 +224,7 @@ th {
     .footer-bottom {
         background-color: rgb(30, 27, 27);
         text-align: center;
-        padding: 20px;
+        padding: 10px;
         border-top: 1px solid #333;
         color: #888;
         font-size: 14px;
